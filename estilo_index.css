@@ -1,0 +1,83 @@
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #000;
+            color: #eee;
+            margin: 0; padding: 0;
+            display: flex; flex-direction: column; min-height: 100vh;
+        }
+        header {
+            background-color: #111;
+            padding: 30px;
+            text-align: center;
+            font-size: 2.5em;
+            font-weight: bold;
+            letter-spacing: 2px;
+            border-bottom: 1px solid #444;
+        }
+        nav {
+            margin: 20px 0;
+            text-align: center;
+        }
+        nav a {
+            color: #eee;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 1.2em;
+            font-weight: 600;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.3s, color 0.3s;
+        }
+        nav a:hover {
+            border-color: #eee;
+            color: #bbb;
+        }
+        main {
+            flex: 1;
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        main p {
+            font-size: 1.3em;
+            line-height: 1.6em;
+            margin-bottom: 30px;
+        }
+        main img {
+            width: 100%;
+            max-width: 700px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(255,255,255,0.2);
+            filter: grayscale(100%);
+            margin-bottom: 30px;
+        }
+        .links-jogos {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        .links-jogos a {
+            background: #222;
+            color: #eee;
+            padding: 15px 25px;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            box-shadow: 0 0 8px rgba(255,255,255,0.1);
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .links-jogos a:hover {
+            background: #eee;
+            color: #000;
+            box-shadow: 0 0 12px rgba(255,255,255,0.5);
+        }
+        footer {
+            background-color: #111;
+            color: #666;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9em;
+            border-top: 1px solid #444;
+        }
